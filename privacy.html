@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LunaCycle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a class="nav-brand" href="index.html">
+      <img src="assets/icon.png" alt="LunaCycle icon" />
+      LunaCycle
+    </a>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <div class="container">
+    <a class="back" href="index.html">&#8592; Back</a>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 21 June 2026</p>
+
+    <p>LunaCycle ("we", "us", "the app") is operated by Usman Khan. We respect your privacy. This document explains what data the app collects, why, and your rights regarding it.</p>
+
+    <hr />
+
+    <h2>1. Data we collect</h2>
+    <table>
+      <tr><th>Category</th><th>Source</th><th>Why we collect it</th></tr>
+      <tr><td>Email address</td><td>Supabase Auth, Google Sign-In</td><td>Account creation and authentication</td></tr>
+      <tr><td>Google profile name &amp; photo</td><td>Google Sign-In</td><td>Display in your profile</td></tr>
+      <tr><td>Auth tokens</td><td>Supabase Auth</td><td>Maintain your signed-in session</td></tr>
+      <tr><td>Purchase history &amp; anonymous subscriber ID</td><td>RevenueCat</td><td>Process subscriptions and unlock premium features</td></tr>
+      <tr><td>App interaction events, device ID, IP address</td><td>PostHog, Firebase Analytics</td><td>Understand how the app is used and improve it</td></tr>
+      <tr><td>Approximate location (derived from IP)</td><td>PostHog, Firebase Analytics</td><td>Regional analytics only — never precise location</td></tr>
+      <tr><td>Crash logs, device model, OS version, app build</td><td>Firebase Crashlytics</td><td>Diagnose and fix bugs</td></tr>
+      <tr><td>FCM push token</td><td>Firebase Messaging</td><td>Deliver in-app notifications</td></tr>
+      <tr><td>Cycle dates, flow levels, symptoms, notes</td><td>Local device storage (Room)</td><td>Core app functionality — never sent to our servers</td></tr>
+    </table>
+
+    <h2>2. How we use your data</h2>
+    <ul>
+      <li><strong>Account management</strong> — create and authenticate your account via Supabase Auth and Google Sign-In.</li>
+      <li><strong>Payments</strong> — verify your subscription status and unlock premium features via RevenueCat.</li>
+      <li><strong>Analytics</strong> — understand feature usage and improve the app (PostHog, Firebase Analytics).</li>
+      <li><strong>Crash diagnostics</strong> — detect and fix bugs automatically via Firebase Crashlytics.</li>
+      <li><strong>Push notifications</strong> — send cycle reminders and app updates via Firebase Cloud Messaging.</li>
+      <li><strong>Cycle predictions</strong> — all period tracking data is processed entirely on your device and never sent to our servers.</li>
+    </ul>
+
+    <h2>3. Sharing</h2>
+    <p>We do not sell your personal data. The third-party services listed below process data on our behalf under their own privacy policies:</p>
+    <ul>
+      <li><strong>Supabase</strong> (auth + data hosting, Sydney region) — <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+      <li><strong>Google / Firebase</strong> (auth, analytics, crash reporting, push) — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      <li><strong>RevenueCat</strong> (subscription management) — <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
+      <li><strong>PostHog</strong> (product analytics, US cloud) — <a href="https://posthog.com/privacy">posthog.com/privacy</a></li>
+    </ul>
+
+    <h2>4. Your rights</h2>
+    <ul>
+      <li><strong>Delete your account and all associated data</strong> in-app from Settings → Account → Delete account. Data is fully purged within 30 days of deletion.</li>
+      <li><strong>Opt out of analytics</strong> in Settings → Privacy → Analytics.</li>
+      <li><strong>Request a data export</strong> by emailing <a href="mailto:ukhan.nedian@gmail.com">ukhan.nedian@gmail.com</a>.</li>
+      <li><strong>Withdraw consent</strong> at any time by deleting your account.</li>
+    </ul>
+
+    <h2>5. Security</h2>
+    <p>All data in transit is encrypted via HTTPS/TLS. Locally stored secrets are protected using AES-GCM encryption via Android Keystore. Supabase data is hosted in Sydney, Australia with row-level security enabled.</p>
+
+    <h2>6. Children</h2>
+    <p>LunaCycle is intended for users aged 13 and older. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided us with personal information, please contact us at <a href="mailto:ukhan.nedian@gmail.com">ukhan.nedian@gmail.com</a> and we will delete it promptly.</p>
+
+    <h2>7. International data transfers &amp; GDPR (EU users)</h2>
+    <p>If you are located in the EEA, your data may be processed in Australia (Supabase), the United States (PostHog, RevenueCat, Firebase/Google), and other countries outside the EEA. Where such transfers occur, we rely on Standard Contractual Clauses and the privacy frameworks of our third-party processors.</p>
+    <p>Under the GDPR, you have the right to access, correct, erase, restrict, or object to processing of your personal data, and to lodge a complaint with your local supervisory authority. To exercise these rights, email <a href="mailto:ukhan.nedian@gmail.com">ukhan.nedian@gmail.com</a>.</p>
+
+    <h2>8. California residents — CCPA</h2>
+    <p>California residents have the right to know what personal data we collect, request deletion, opt out of sale (we do not sell personal data), and non-discrimination for exercising privacy rights. To submit a CCPA request, email <a href="mailto:ukhan.nedian@gmail.com">ukhan.nedian@gmail.com</a>.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>We will update this page when our data practices change. The "Last updated" date at the top reflects the most recent revision.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy questions: <strong><a href="mailto:ukhan.nedian@gmail.com">ukhan.nedian@gmail.com</a></strong><br />
+    Usman Khan, Pakistan.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p>&copy; 2026 Usman Khan. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
